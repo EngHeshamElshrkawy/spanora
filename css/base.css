@@ -3,6 +3,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 
 body {
   min-width: 320px;
   margin: 0;
+  padding-top: var(--header-height);
   background: var(--page-wash), var(--cream);
   color: var(--ink);
   font-family: var(--font-sans);

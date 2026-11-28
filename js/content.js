@@ -3,8 +3,6 @@ window.SPANORA = {
     email: "Conecta@spanora.info",
     whatsapp: "2001275368833",
     currency: "EGP",
-    currencyPlaceholder: true,
-    showTestimonialPlaceholders: true,
     lensStyle: "torch",
     revealThreshold: 0.9
   },
@@ -31,11 +29,7 @@ window.SPANORA = {
   },
   teacher: {
     name: "Mai AbdelAziz",
-    // photo: "./assets/teacher-placeholder.svg",
     photo: "./assets/photo.jpeg",
-    // bio: "[A short introduction in the teacher's own voice will appear here.]",
-    bio: "",
-    placeholder: false,
     credentials: [
       { label: "Academic background", value: "Faculty of Al-Alsun, Ain Shams University" },
       { label: "Spanish language proficiency", value: "DELE C1 Certification" },
@@ -54,12 +48,42 @@ window.SPANORA = {
         "Lessons follow a clear academic progression while incorporating engaging activities, cultural insights, and real-life language nuances. Students are gradually introduced to professional and practical Spanish used in everyday communication."
       ],
       format: "Online · recordings available on request",
+      // Temporary values for the owner to replace with finalized sublevel fees and hours.
       fees: [
-        { level: "A1", parts: "A1.1 + A1.2", price: 2500, placeholder: true },
-        { level: "A2", parts: "A2.1 + A2.2", price: 2500, placeholder: true },
-        { level: "B1", parts: "B1.1 + B1.2", price: 3000, placeholder: true },
-        { level: "B2", parts: "B2.1 + B2.2", price: 3500, placeholder: true }
-      ]
+        {
+          level: "A1",
+          sublevels: [
+            { level: "A1.1", price: 8000, hours: "40 h" },
+            { level: "A1.2", price: 8000, hours: "40 h" },
+            { level: "A1.3", price: 8000, hours: "40 h" }
+          ]
+        },
+        {
+          level: "A2",
+          sublevels: [
+            { level: "A2.1", price: 8000, hours: "40 h" },
+            { level: "A1.2", price: 8000, hours: "40 h" },
+            { level: "A1.3", price: 8000, hours: "40 h" }
+          ]
+        },
+        {
+          level: "B1",
+          sublevels: [
+            { level: "B1.1", price: 11000, hours: "55 h" },
+            { level: "B1.2", price: 10500, hours: "52.5 h" },
+            { level: "B1.3", price: 10500, hours: "52.5 h" }
+          ]
+        },
+        {
+          level: "B2",
+          sublevels: [
+            { level: "B2.1", price: 13500, hours: "67.5 h" },
+            { level: "B2.2", price: 13500, hours: "67.5" },
+            { level: "B2.3", price: 13000, hours: "65 h" }
+          ]
+        }
+      ],
+      feeNote: "Each sublevel is paid separately, so you can continue at your own pace without committing to the full level."
     },
     {
       name: "Amo la Lectura",
@@ -70,12 +94,12 @@ window.SPANORA = {
         "Learn Spanish through the power of literature. In this program, we explore carefully selected Spanish texts and books together, using them as a gateway to language mastery.",
         "Students develop reading fluency, pronunciation, vocabulary, and grammatical awareness while discovering the richness of Spanish-speaking cultures and authors. It is an immersive and intellectually stimulating way to learn the language."
       ],
+      prerequisite: "Prerequisite: Students should have at least an A1 level in Spanish.",
       format: "Online · live on Google Meet",
       fees: [
-        { level: "A1", price: 1500, placeholder: true },
-        { level: "A2", price: 2000, placeholder: true },
-        { level: "B1", price: 2500, placeholder: true },
-        { level: "B2", price: 2500, placeholder: true }
+        { level: "A2", price: 4500, hours: "20h - 2 hours per week" },
+        { level: "B1", price: 6750, hours: "30h - 2 hours per week" },
+        { level: "B2", price: 6750, hours: "30h - 2 hours per week" }
       ]
     },
     {
@@ -88,12 +112,12 @@ window.SPANORA = {
         "This course helps students develop practical communication skills quickly and gain a deeper understanding of how Spanish is spoken in real life across different cultures."
       ],
       aside: "And yes, participation may include singing along to Spanish classics.",
+      prerequisite: "Prerequisite: Students should have at least an A1 level in Spanish.",
       format: "Online · live on Google Meet",
       fees: [
-        { level: "A1", price: 1500, placeholder: true },
-        { level: "A2", price: 2000, placeholder: true },
-        { level: "B1", price: 2500, placeholder: true },
-        { level: "B2", price: 2500, placeholder: true }
+       { level: "A2", price: 4500, hours: "20h - 2 hours per week" },
+       { level: "B1", price: 6750, hours: "30h - 2 hours per week" },
+       { level: "B2", price: 6750, hours: "30h - 2 hours per week" }
       ]
     },
     {
@@ -106,13 +130,16 @@ window.SPANORA = {
         "This course focuses on professional vocabulary, workplace communication, presentations, and industry-relevant language skills to help you navigate international opportunities effectively."
       ],
       format: "Online · recordings available on request",
-      fees: [{ level: null, label: "Program fee", price: 2000, placeholder: true }]
+      fees: [{ level: null, label: "Program fee", price: 2000 }]
     }
   ],
   testimonials: [
-    { quote: "A real student story will be shared here soon.", name: "Student name", program: "Program · level" },
-    { quote: "A real student story will be shared here soon.", name: "Student name", program: "Program · level" },
-    { quote: "A real student story will be shared here soon.", name: "Student name", program: "Program · level" }
+    { quote: "Fuiste un maestro increíble que estaba lleno de pasión por la enseñanza y el amor por el idioma. Lo siento por no haber avanzado más con el idioma español porque no estoy en Egipto en este momento, pero si tuviera la oportunidad de volver y continuar con el idioma, definitivamente te buscaría primero. ☺️☺️.", translation: "You were an incredible teacher, full of passion for teaching and love for the language. I'm sorry I didn't make more progress in Spanish because I'm not in Egypt right now, but if I had the chance to come back and continue learning, I would definitely look for you first. ☺️☺️.", name: "Gad", program: "A1" },
+    { quote: "De verdad fue un curso genial❤️. En ese momento estuve en el grupo de adolescentes y me animaste mucho a continuar, y tus clases me han beneficiado hasta ahora, y lo pasé genial. Desde entonces no he parado de aprender español y ahora estoy en el nivel B2.2. Gracias por tu esfuerzo😍", translation: "It really was a great course ❤️. At the time I was in the teenage group, and you encouraged me a lot to keep going. Your classes have helped me up to now, and I had a wonderful time. I haven't stopped learning Spanish since, and I'm now at level B2.2. Thank you for all your effort 😍.", name: "Alia", program: "A1" },
+    { quote: "Me encantó aprender español contigo! Tu forma de enseñar hacía que todo fuera fácil y divertido, y conseguiste que me enamorara del idioma. Tus clases siempre eran muy interactivas, hacíamos muchas actividades y ¡aprender contigo siempre fue muy divertido! Siempre fuiste muy paciente con nosotros, y te lo agradezco muchísimo. ¡Me alegra mucho haber sido tu alumna! ❤️", translation: "I loved learning Spanish with you! Your way of teaching made everything easy and fun, and you made me fall in love with the language. Your classes were always interactive, we did lots of activities, and learning with you was always so much fun! You were always very patient with us, and I'm so grateful. I'm very glad I was your student! ❤️", name: "Mariam", program: "A1" },
+    { quote: "Fue muy divertido asistir a tus clases y Me encanto aprender español contigo Tu forma de enseñar hacía que las clases fueran muy interesantes y divertidas .conseguiste que me enamorara del idioma", translation: "It was so much fun attending your classes, and I loved learning Spanish with you. Your way of teaching made the classes very interesting and fun, and you made me fall in love with the language.", name: "Abdulrahman", program: "A1" },
+    { quote: "Me encantó mucho asistir a tus cursos Porque sabes cómo entregar información de una manera simple y fácil y haces un gran esfuerzo para entregar información y sabes cómo tratar con nosotros y honestamente porque también me encanta su risa y la amo personalmente❤️🫰🤞", translation: "I really loved attending your courses because you know how to explain things simply and clearly, and you make a great effort to share information and connect with us. Honestly, I also love your laugh and personally adore you ❤️🫰🤞.", name: "Ayténe", program: "Adolescents course - A1" },
+    { quote: "Fue un curso increíble y me encantó muchísimo aprender contigo Desde la primera vez que decidí aprender español, me pareciste una persona muy amable, organizada y trabajadora Además, siempre preparabas actividades diferentes e interesantes.", translation: "It was an incredible course, and I absolutely loved learning with you. From the moment I decided to learn Spanish, you seemed very kind, organised, and hardworking. You also always prepared different and interesting activities.", name: "Rewan", program: "A1" }
   ],
   faqs: [
     { question: "How do I choose the right course for me?", answer: "Start with your goals! Think about why you want to learn Spanish, what motivates you, and how you prefer to learn. If you're unsure, contact us and we'll help you explore the most suitable option." },
